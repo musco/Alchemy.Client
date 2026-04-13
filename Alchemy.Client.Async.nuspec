@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<package>
+  <metadata>
+	<id>$id$</id>
+	<version>1.9.5.1</version>
+	<title>$title$</title>
+	<requireLicenseAcceptance>false</requireLicenseAcceptance>
+	<description>The Alchemy Asynchronous library</description>
+	<releaseNotes></releaseNotes>
+	<copyright>Copyright 2014</copyright>
+	<tags>Alchemy Alchemy.Async Alchemy.Client Alchemy.Client.Async AlchemyClient</tags>
+	<dependencies>
+		<dependency id="Alchemy.Common" version="1.9.5.1" />
+	</dependencies>
+  </metadata>
+</package>
